@@ -1,0 +1,17 @@
+{
+  "name": "La aventura de las rutinas",
+  "short_name": "Rutinas Dragón",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#e9d8ff",
+  "theme_color": "#55258b",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "dragon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

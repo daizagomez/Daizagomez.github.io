@@ -1,0 +1,10 @@
+INSTALACIÓN EN ANDROID
+
+Es una PWA instalable, no un APK. Para instalarla debe publicarse primero en una dirección HTTPS.
+
+1. Sube juntos index.html, manifest.webmanifest, sw.js y dragon.svg a un alojamiento web estático HTTPS (por ejemplo, GitHub Pages).
+2. En la tablet, abre la dirección HTTPS en Google Chrome.
+3. Pulsa ⋮ > “Instalar aplicación” o “Añadir a pantalla de inicio” y confirma.
+4. Abre Rutinas Dragón desde su icono. Tras la primera carga puede funcionar sin conexión.
+
+El progreso se guarda localmente en ese navegador/tablet. Si borras sus datos o cambias de dispositivo, puede perderse. Para actualizar, vuelve a publicar los archivos.
